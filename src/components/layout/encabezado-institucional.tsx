@@ -4,6 +4,7 @@ import { ShieldCheck } from "lucide-react";
 const ENLACES = [
   { href: "/", texto: "Inicio" },
   { href: "/comisarias", texto: "Comisarías" },
+  { href: "/personal", texto: "Personal" },
 ] as const;
 
 export function EncabezadoInstitucional() {
