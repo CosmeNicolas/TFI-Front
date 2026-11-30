@@ -14,10 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Policía Tucumán — Departamento de Comunicaciones",
-    description:
-      "Sistema de gestión de comisarías, personal, recursos y actas del Departamento de Comunicaciones.",
-  };
+  title: "Policía Tucumán — Departamento de Comunicaciones",
+  description:
+    "Sistema de gestión de comisarías, personal, recursos y actas del Departamento de Comunicaciones.",
+};
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

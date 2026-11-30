@@ -1,5 +1,5 @@
 export interface RespuestaSalud {
-    estado: "ok";
-    servicio: string;
-    marcaDeTiempo: string;
-  }
+  estado: "ok";
+  servicio: string;
+  marcaDeTiempo: string;
+}

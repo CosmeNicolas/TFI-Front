@@ -15,11 +15,11 @@ describe("MarcoAplicacion", () => {
     );
 
     expect(
-      screen.getByText("Gestión y Seguimiento de Obras San Juan"),
+      screen.getByText("Departamento de Comunicaciones"),
     ).toBeInTheDocument();
     expect(screen.getByText("Contenido de prueba")).toBeInTheDocument();
     expect(
-      screen.getByText("Gestor GIS. Plataforma institucional en preparación."),
+      screen.getByText("Policía Tucumán — Departamento de Comunicaciones."),
     ).toBeInTheDocument();
   });
 
