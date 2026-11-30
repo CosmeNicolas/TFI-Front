@@ -14,10 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gestor GIS — Gestión y Seguimiento de Obras San Juan",
-  description:
-    "Frontend institucional para la gestión y el seguimiento de recursos, estaciones, actas y dependencias operativas.",
-};
+    title: "Policía Tucumán — Departamento de Comunicaciones",
+    description:
+      "Sistema de gestión de comisarías, personal, recursos y actas del Departamento de Comunicaciones.",
+  };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
